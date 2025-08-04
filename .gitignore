@@ -1,4 +1,5 @@
 *
-!.gitignore
-!Palimdrome.checker/
-!Palimdrome.checker/**/*
+
+!Stop.Watch/
+!Stop.Watch/**/*
+
